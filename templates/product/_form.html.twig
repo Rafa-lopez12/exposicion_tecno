@@ -1,0 +1,31 @@
+{{ form_start(form, {'attr': {'class': 'needs-validation'}}) }}
+    <div class="mb-3">
+        {{ form_label(form.name, 'Product Name', {'label_attr': {'class': 'form-label'}}) }}
+        {{ form_widget(form.name, {'attr': {'class': 'form-control'}}) }}
+        {{ form_errors(form.name) }}
+    </div>
+    <div class="mb-3">
+        {{ form_label(form.description, 'Description', {'label_attr': {'class': 'form-label'}}) }}
+        {{ form_widget(form.description, {'attr': {'class': 'form-control'}}) }}
+        {{ form_errors(form.description) }}
+    </div>
+    <div class="mb-3">
+        {{ form_label(form.cost, 'Cost', {'label_attr': {'class': 'form-label'}}) }}
+        {{ form_widget(form.cost, {'attr': {'class': 'form-control'}}) }}
+        {{ form_errors(form.cost) }}
+    </div>
+    <div class="mb-3">
+        {{ form_label(form.quantity, 'Quantity', {'label_attr': {'class': 'form-label'}}) }}
+        {{ form_widget(form.quantity, {'attr': {'class': 'form-control'}}) }}
+        {{ form_errors(form.quantity) }}
+    </div>
+    <div class="mb-3">
+        {{ form_label(form.category, 'Category', {'label_attr': {'class': 'form-label'}}) }}
+        {{ form_widget(form.category, {'attr': {'class': 'form-control'}}) }}
+        {{ form_errors(form.category) }}
+    </div>
+    
+    <button type="submit" class="btn btn-primary">
+        {{ button_label|default('<i class="fas fa-save"></i> Save')|raw }}
+    </button>
+{{ form_end(form) }}
